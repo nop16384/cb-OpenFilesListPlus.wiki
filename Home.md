@@ -8,7 +8,7 @@ The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, b
  2. it has a "productivity" mode in which you switch the current edited file by **single-clicking** a file in a sub-pane
 
 #### 3 Manual
-Click the little colored bars and see ( traffic light have the same meaning everywhere ).
+Click the little colored bars and see ( traffic lights have the same meaning everywhere ).
 
 #### 4 Development status
 Currently beta.
