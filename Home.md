@@ -14,12 +14,15 @@ Click the little colored bars and see ( traffic lights have the same meaning eve
 Currently beta.
 
 #### 5 Getting it
+
 ##### 5.1 Compilation
   Can be compiled from _codeblocks_.  
 
   For compiling, you **must** have the _codeblocks_ sdk installed.  
 
   The path to the _codeblocks_ sdk you want to compile against **must** be specified in the _codeblocks_ "build options" --> "search directories" [dialog](http://www.mediafire.com/view/i4hnc65gjtyrcw2/compile-specify-cb-sdk-path.png)
+
+##### 5.2 Installation
 
 #### 6 issues
 Compiling against wx-3.0 is not yet supported, expect bugs if you do that.
