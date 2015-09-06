@@ -19,7 +19,7 @@ Currently beta.
 
   For compiling, you **must** have the _codeblocks_ sdk installed.  
 
-  The path to the _codeblocks_ sdk you want to compile against **must** be specified in the _codeblocks_ "build options" --> "search directories" [screenshot](http://www.mediafire.com/view/zhn9yzyr2f6v2d4/envvars-per-target-001.png)
+  The path to the _codeblocks_ sdk you want to compile against **must** be specified in the _codeblocks_ "build options" --> "search directories" [dialog](http://www.mediafire.com/view/i4hnc65gjtyrcw2/compile-specify-cb-sdk-path.png)
 
 #### 6 issues
 Compiling against wx-3.0 is not yet supported, expect bugs if you do that.
