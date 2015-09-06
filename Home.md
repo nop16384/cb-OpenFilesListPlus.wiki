@@ -23,5 +23,6 @@ Currently beta.
 
 ![detail](http://www.mediafire.com/view/zhn9yzyr2f6v2d4/envvars-per-target-001.png)
 
+
 #### 6 issues
 Compiling against wx-3.0 is not yet supported, expect bugs if you do that.
