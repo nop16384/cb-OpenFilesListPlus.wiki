@@ -32,7 +32,9 @@ Currently beta.
   - the plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
     included in the original C::B source code. A request to merge these events has been set to the
     C::B team, who has accepted. Wait & see.
-    Meanwhile I made a patch for C::B svn10499
+    Meanwhile I made a [patch](http://github.com/earlgrey-bis/cb-OpenFilesListPlus/blob/master/src/svn10499.cbEVT_WORKSPACE_CLOSE.patch) for C::B svn10499 :  
+    `cd svn10499/trunk`  
+    `patch -R -p2 < svn10499.cbEVT_WORKSPACE_CLOSE.patch`
 
 ##### 5.2 Installation
   Once it is compiled, copy the OpenFilesListPlus.zip and the libOpenFilesList.so files in the _codeblocks_ installation folders.
