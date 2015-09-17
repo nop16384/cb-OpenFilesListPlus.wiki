@@ -1,5 +1,6 @@
 #### 1 Short description
 This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin.
+
 #### 2 Presentation - features
 Here is a [screenshot](http://www.mediafire.com/view/5c6hlazxfg3hn78/presentation-features-001.png)
 
@@ -8,21 +9,33 @@ The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, b
  2. it has a "productivity" mode in which you switch the current edited file by **single-clicking** a file in a sub-pane
 
 #### 3 Manual
-Click the little colored bars and see ( traffic lights have the same meaning everywhere ).
+Click the little colored bars and see ( traffic lights have the same meaning everywhere ).  
+Panels are workspace-dependant.  
+Each project defines in which panel its open files must appear in. 
 
 #### 4 Development status
 Currently beta.
 
-#### 5 Getting it
+#### 5 Getting it ( Linux only for the moment )
 
 ##### 5.1 Compilation
-  Can be compiled from _codeblocks_.  
+  Can be compiled from _codeblocks_ ( Open the "cb-oflp-plugin.cbp" file ).
 
-  For compiling, you **must** have the _codeblocks_ sdk installed.  
+##### 5.1.1 Prerequisites
+  For compiling, 
 
-  The path to the _codeblocks_ sdk you want to compile against **must** be specified in the _codeblocks_ "build options" --> "search directories" [dialog](http://www.mediafire.com/view/i4hnc65gjtyrcw2/compile-specify-cb-sdk-path.png)
+  - you **must** have the _codeblocks_ sources installed.  
+    The path to the _codeblocks_ sdk you want to compile against **must** be specified in the _codeblocks_ 
+    "build options" --> "search directories" [dialog](http://www.mediafire.com/view/i4hnc65gjtyrcw2/compile-
+    specify-cb-sdk-path.png)
+
+  - the plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
+    included in the original C::B source code. A request to merge these events has been set to the
+    C::B team, who has accepted. Wait & see.
+    Meanwhile I made a patch for C::B svn10499
 
 ##### 5.2 Installation
+  Once it is compiled, copy the OpenFilesListPlus.zip and the libOpenFilesList.so files in the _codeblocks_ installation folders.
 
 #### 6 issues
 Compiling against wx-3.0 is not yet supported, expect bugs if you do that.
