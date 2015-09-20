@@ -14,9 +14,10 @@ Panels are workspace-dependant.
 Each project defines in which panel its open files must appear in. 
 
 #### 4 Development status
-Currently beta.
+Work in progress, no release candidate yet. The **'alpha'** tagged commits should be runnable, I use them.
 
 #### 5 Getting it ( Linux only for the moment )
+  Get the last **'alpha'** tagged version from github.
 
 ##### 5.1 Compilation
   Can be compiled from _codeblocks_ ( Open the "cb-oflp-plugin.workspace" file ).
