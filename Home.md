@@ -19,7 +19,7 @@ Currently beta.
 #### 5 Getting it ( Linux only for the moment )
 
 ##### 5.1 Compilation
-  Can be compiled from _codeblocks_ ( Open the "cb-oflp-plugin.cbp" file ).
+  Can be compiled from _codeblocks_ ( Open the "cb-oflp-plugin.workspace" file ).
 
 ##### 5.1.1 Prerequisites
   For compiling, 
@@ -30,14 +30,22 @@ Currently beta.
     specify-cb-sdk-path.png)
 
   - the plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
-    included in the original C::B source code. A request to merge these events has been set to the
+    included in the original C::B source code. **It means that you have to recompile _codeblocks_**.  
+    A request to merge these events has been set to the
     C::B team, who has accepted. Wait & see.
     Meanwhile I made a [patch](http://github.com/earlgrey-bis/cb-OpenFilesListPlus/blob/master/src/svn10499.cbEVT_WORKSPACE_CLOSE.patch) for C::B svn10499 :  
     `cd svn10499/trunk`  
     `patch -R -p2 < svn10499.cbEVT_WORKSPACE_CLOSE.patch`
 
 ##### 5.2 Installation
-  Once it is compiled, copy the OpenFilesListPlus.zip and the libOpenFilesList.so files in the _codeblocks_ installation folders.
+  Once you have 
+
+  - compiled & installed _codeblocks_ patched with the cbEVT_WORKSPACE_CLOSE events
+  - compiled OpenFilesListPlus
+
+copy the OpenFilesListPlus.zip and the libOpenFilesList.so files in the _codeblocks_ installation folders. The plugin should load automatically at _codeblocks_ startup.
+
+
 
 #### 6 issues
-Compiling against wx-3.0 is not yet supported, expect bugs if you do that.
+Compiling against wx-3.0 is not yet tested.
