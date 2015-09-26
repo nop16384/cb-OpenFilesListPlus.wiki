@@ -1,52 +1,65 @@
-#### 1 Short description
+### 1 Short description
 This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin.
 
-#### 2 Presentation - features
+### 2 Presentation - features
 Screenshots [here](https://github.com/earlgrey-bis/cb-OpenFilesListPlus/wiki/screenshots)
 
 The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, but in addition :
  1. you can group open files in sub-panes
  2. it has a "productivity" mode in which you switch the current edited file by **single-clicking** a file in a sub-pane
 
-#### 3 Manual
+### 3 Manual
 Click the little colored bars and see ( traffic lights have the same meaning everywhere ).  
 Panels are workspace-dependant.  
 Each project defines in which panel its open files must appear in. 
 
-#### 4 Development status
+### 4 Development status
 Work in progress, no release candidate yet. The **'alpha'** tagged commits should be runnable, I use them.
 
-#### 5 Getting it ( Linux only for the moment )
-  Get the last **'alpha'** tagged version from github.
+### 5 Getting it working ( Linux only for the moment )
 
-##### 5.1 Compilation
-  Can be compiled from _codeblocks_ ( Open the "cb-oflp-plugin.workspace" file ).
+#### 5.0 Prerequisites
 
-##### 5.1.1 Prerequisites
-  For compiling, 
+The plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
+included in the original C::B source code. 
+A request to merge these events was sent to the C::B team, who accepted. This has been done in 
+svn revision 10502. 
 
-  - you **must** have the _codeblocks_ sources installed.  
-    The path to the _codeblocks_ sdk you want to compile against **must** be specified in the _codeblocks_ 
-    "build options" --> "search directories" [dialog](http://www.mediafire.com/view/i4hnc65gjtyrcw2/compile-
-    specify-cb-sdk-path.png)
+In short terms, **you have to compile a _codeblocks_ svn revision >= 10502  for getting the plugin to work**.  
 
-  - the plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
-    included in the original C::B source code. **It means that you have to recompile _codeblocks_**.  
-    A request to merge these events has been set to the
-    C::B team, who has accepted. Wait & see.
-    Meanwhile I made a [patch](http://github.com/earlgrey-bis/cb-OpenFilesListPlus/blob/master/src/svn10499.cbEVT_WORKSPACE_CLOSE.patch) for C::B svn10499 :  
-    `cd svn10499/trunk`  
-    `patch -R -p2 < svn10499.cbEVT_WORKSPACE_CLOSE.patch`
+#### 5.1 _codeblocks_ installation
 
-##### 5.2 Installation
-  Once you have 
+##### 5.1.1 Getting the sources
+Easy, checkout a svn revision ( >= 10502 ) from their [their svn repository](http://svn.code.sf.net/p/codeblocks/code/trunk), for example if you want to get the revision 10502 :  
+`svn checkout svn://svn.code.sf.net/p/codeblocks/code/trunk@10502`
 
-  - compiled & installed _codeblocks_ patched with the cbEVT_WORKSPACE_CLOSE events
-  - compiled OpenFilesListPlus
+##### 5.1.2 Build & install
 
-copy the OpenFilesListPlus.zip and the libOpenFilesList.so files in the _codeblocks_ installation folders. The plugin should load automatically at _codeblocks_ startup.
+###### 5.1.2.1 Linux
+If you dont already have a _codeblocks_ version on your system, you can just issue  
+`$./bootstrap && ./configure && make`  
+then  
+`#make install`  
 
+If you already have a _codeblocks_ version on your system
 
+###### 5.1.2.2 Mac
+?
+###### 5.1.2.3 Windows
+?
+#### 5.2 _OpenFilesListPlus_ installation
+
+##### 5.2.1 Getting the sources
+Get the latest 'alpha' tagged commit on github.
+
+##### 5.2.2 Build
+
+For all platforms, open `codeblocks.oflp-plugin.workspace` within _codeblocks_, select target 'public' and compile. 
+This should give you 3 files : `libOpenFilesList.so` , `OpenFilesListPlus.zip` `OpenFilesListPlus.cbPlugin`.
+
+##### 5.2.3 Install
+
+For all platforms, you can just install the plugin from _codeblocks_ , clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
 
 #### 6 issues
 Compiling against wx-3.0 is not yet tested.
