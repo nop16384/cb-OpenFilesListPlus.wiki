@@ -43,17 +43,17 @@ then
 
 If you already have a _codeblocks_ version on your system, else you remove the installed one with your package manager and do like above, else you install a second one. Here follows how to do that.
 
-1. create a directory for installation, for example "/usr/local/codeblocks"  
-1.1. `#mkdir /usr/local/codeblocks`  
-1.2. `#ln -s /usr/local/codeblocks /usr/local/codeblocks/share` ( no error here, type that )  
+* 1 create a directory for installation, for example "/usr/local/codeblocks"  
+`#mkdir /usr/local/codeblocks`  
+`#ln -s /usr/local/codeblocks /usr/local/codeblocks/share` ( no error here, type that )  
 
-2. from the _codeblocks_ source tree :  
-2.1. `$./bootstrap`  
-2.2. `$./configure --prefix="/usr/local/codeblocks" --exec-prefix="/usr/local/codeblocks" --datarootdir="/usr/local/codeblocks" --datadir="/usr/local/codeblocks"`  
-2.3. `$make`  
-2.4. `#make install`  
+* 2 from the _codeblocks_ source tree :  
+`$./bootstrap`  
+`$./configure --prefix="/usr/local/codeblocks" --exec-prefix="/usr/local/codeblocks" --datarootdir="/usr/local/codeblocks" --datadir="/usr/local/codeblocks"`  
+`$make`  
+`#make install`  
 
-3. for running it do :  
+* 3 for running it do :  
 `$export LD_LIBRARY_PATH="/usr/local/codeblocks"`  
 `$/usr/local/codeblocks/bin/codeblocks`  
 You can automate these commands in a bash script for commodity :
