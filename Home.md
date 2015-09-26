@@ -41,7 +41,29 @@ If you dont already have a _codeblocks_ version on your system, you can just iss
 then  
 `#make install`  
 
-If you already have a _codeblocks_ version on your system
+If you already have a _codeblocks_ version on your system, else you remove the installed one with your package manager and do like above, else you install a second one. Here follows how to do that.
+
+1. create a directory for installation, for example "/usr/local/codeblocks"  
+1.1. `#mkdir /usr/local/codeblocks`  
+1.2. `#ln -s /usr/local/codeblocks /usr/local/codeblocks/share` ( no error here, type that )  
+
+2. from the _codeblocks_ source tree :  
+2.1. `$./bootstrap`  
+2.2. `$./configure --prefix="/usr/local/codeblocks" --exec-prefix="/usr/local/codeblocks" --datarootdir="/usr/local/codeblocks" --datadir="/usr/local/codeblocks"`  
+2.3. `$make`  
+2.4. `#make install`  
+
+3. for running it do :  
+`$export LD_LIBRARY_PATH="/usr/local/codeblocks"`  
+`$/usr/local/codeblocks/bin/codeblocks`  
+You can automate these commands in a bash script for commodity :
+```
+#!/bin/bash
+export LD_LIBRARY_PATH="/usr/local/codeblocks"
+exec /usr/local/codeblocks/bin/codeblocks
+```
+
+
 
 ###### 5.1.2.2 Mac
 ?
@@ -59,7 +81,7 @@ This should give you 3 files : `libOpenFilesList.so` , `OpenFilesListPlus.zip` `
 
 ##### 5.2.3 Install
 
-For all platforms, you can just install the plugin from _codeblocks_ , clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
+For all platforms, you can just install the plugin from _codeblocks_ ( the one that you just have compiled ), clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
 
 #### 6 issues
 Compiling against wx-3.0 is not yet tested.
