@@ -1,5 +1,6 @@
 ### 1 Short description
-This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin.
+This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin. Unlike the classic OpenFileList plugin, it
+lets you organize the open files in panels, which is useful when many files are open.
 
 ### 2 Presentation - features
 Screenshots [here](https://github.com/earlgrey-bis/cb-OpenFilesListPlus/wiki/screenshots)
@@ -63,8 +64,6 @@ export LD_LIBRARY_PATH="/usr/local/codeblocks"
 exec /usr/local/codeblocks/bin/codeblocks
 ```
 
-
-
 ###### 5.1.2.2 Mac
 ?
 ###### 5.1.2.3 Windows
@@ -76,7 +75,10 @@ Get the latest 'alpha' tagged commit on github.
 
 ##### 5.2.2 Build
 
-For all platforms, open `codeblocks.oflp-plugin.workspace` within _codeblocks_, select target 'public' and compile. 
+For all platforms, open `codeblocks.oflp-plugin.workspace` within _codeblocks_.  
+You have to manually set the include path for the _codeblocks_ source tree you have downloaded here.  
+Select target 'public' and compile.  
+
 This should give you 3 files : `libOpenFilesList.so` , `OpenFilesListPlus.zip` `OpenFilesListPlus.cbPlugin`.
 
 ##### 5.2.3 Install
