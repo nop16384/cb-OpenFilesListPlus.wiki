@@ -1,9 +1,9 @@
 ### 1 Short description
-This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin. Unlike the classic OpenFileList plugin, it
-lets you organize the open files in panels, which is useful when many files are open.
+This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin. 
 
 ### 2 Presentation - features
-Screenshots [here](https://github.com/earlgrey-bis/cb-OpenFilesListPlus/wiki/screenshots)
+Screenshots [here](http://www.mediafire.com/view/5c6hlazxfg3hn78/presentation-features-001.png), 
+[here](http://www.mediafire.com/view/32twxxgs23kx29f/presentation-features-002.png)  
 
 The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, but in addition :
  1. you can group open files in sub-panes
@@ -73,17 +73,17 @@ exec /usr/local/codeblocks/bin/codeblocks
 ##### 5.2.1 Getting the sources
 Get the latest 'alpha' tagged commit on github.
 
-##### 5.2.2 Build
+##### 5.2.2 Build ( all platforms )
 
-For all platforms, open `codeblocks.oflp-plugin.workspace` within _codeblocks_.  
-You have to manually set the include path for the _codeblocks_ source tree you have downloaded here.  
-Select target 'public' and compile.  
+* Open `codeblocks.oflp-plugin.workspace` within _codeblocks_.  
+* Set the include path for the _codeblocks_ source tree you have downloaded [like this](http://www.mediafire.com/view/zd7q3v80igooyq2/compile-specify-cb-sdk-path.png).  
+* Select target 'public' and compile.  
 
 This should give you 3 files : `libOpenFilesList.so` , `OpenFilesListPlus.zip` `OpenFilesListPlus.cbPlugin`.
 
-##### 5.2.3 Install
+##### 5.2.3 Install ( all platforms )
 
-For all platforms, you can just install the plugin from _codeblocks_ ( the one that you just have compiled ), clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
+You can just install the plugin from _codeblocks_ ( the one that you just have compiled ), clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
 
 #### 6 issues
-Compiling against wx-3.0 is not yet tested.
+Compiling against wxWidgets >= 3.0 is not yet tested.
