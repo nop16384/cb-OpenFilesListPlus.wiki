@@ -11,79 +11,43 @@ The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, b
 
 ### 3 Manual
 Click the little colored bars and see ( traffic lights have the same meaning everywhere ).  
-Panels are workspace-dependant.  
+The workspace defines panels.  
 Each project defines in which panel its open files must appear in. 
 
 ### 4 Development status
-Work in progress, no release candidate yet. The **'alpha'** tagged commits should be runnable, I use them.
+Work in progress, no release candidate yet.  
+The **'master'** branch is for the main developpement.  
+The **'pub'** branch is for end-users ; versions in that branch should be runnable.
 
-### 5 Getting it working ( Linux only for the moment )
+### 5 Getting it working
 
-#### 5.0 Prerequisites
-
-The plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
-included in the original C::B source code. 
+* The plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
+included in historical C::B source code. 
 A request to merge these events was sent to the C::B team, who accepted. This has been done in 
 svn revision 10502. 
-
 In short terms, **you have to compile a _codeblocks_ svn revision >= 10502  for getting the plugin to work**.  
+* wxWidgets 2.8.12 ( or 2.8.12-rc2 ) required, wxWidgets > 2.8.12 untested at the moment
 
-#### 5.1 _codeblocks_ installation
+#### 5.1 Install the OpenFilesListPlus sources
+clone the repo : `git clone https://github.com/earlgrey-bis/cb-OpenFilesListPlus.git`  
+switch to pub branch : `git checkout -b pub` 
 
-##### 5.1.1 Getting the sources
-Easy, checkout a svn revision ( >= 10502 ) from their [their svn repository](http://svn.code.sf.net/p/codeblocks/code/trunk), for example if you want to get the revision 10502 :  
-`svn checkout svn://svn.code.sf.net/p/codeblocks/code/trunk@10502`
+#### 5.2 Set up C::B global vars
+cb : Since you have a fresh _codeblocks_ svn revision >= 10502, define cb base field accordingly  
+wx : Header files for wxWidgets
 
-##### 5.1.2 Build & install
+#### 5.3 Build
 
-###### 5.1.2.1 Linux
-If you dont already have a _codeblocks_ version on your system, you can just issue  
-`$./bootstrap && ./configure && make`  
-then  
-`#make install`  
+##### 5.3.1 Build : Linux
+Build the devel-linux or Debug-linux target
+ 
+##### 5.3.2 Build : Windows
+Build the devel-ms or Debug-ms target
 
-If you already have a _codeblocks_ version on your system, else you remove the installed one with your package manager and do like above, else you install a second one. Here follows how to do that.
+###### 5.3.3 Build : Mac
+contributions welcome !
 
-* 1 create a directory for installation, for example "/usr/local/codeblocks"  
-`#mkdir /usr/local/codeblocks`  
-`#ln -s /usr/local/codeblocks /usr/local/codeblocks/share` ( no error here, type that )  
+##### 5.4 Install ( all platforms )
+The `OpenFilesListPlus.cbplugin` file is under the `devel` or `Debug` directory, depending the target you have compiled.
+You can install the plugin from _codeblocks_ : clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
 
-* 2 from the _codeblocks_ source tree :  
-`$./bootstrap`  
-`$./configure --prefix="/usr/local/codeblocks" --exec-prefix="/usr/local/codeblocks" --datarootdir="/usr/local/codeblocks" --datadir="/usr/local/codeblocks"`  
-`$make`  
-`#make install`  
-
-* 3 for running it do :  
-`$export LD_LIBRARY_PATH="/usr/local/codeblocks"`  
-`$/usr/local/codeblocks/bin/codeblocks`  
-You can automate these commands in a bash script for commodity :
-```
-#!/bin/bash
-export LD_LIBRARY_PATH="/usr/local/codeblocks"
-exec /usr/local/codeblocks/bin/codeblocks
-```
-
-###### 5.1.2.2 Mac
-?
-###### 5.1.2.3 Windows
-?
-#### 5.2 _OpenFilesListPlus_ installation
-
-##### 5.2.1 Getting the sources
-Get the latest 'alpha' tagged commit on github.
-
-##### 5.2.2 Build ( all platforms )
-
-* Open `codeblocks.oflp-plugin.workspace` within _codeblocks_.  
-* Set the include path for the _codeblocks_ source tree you have downloaded [like this](http://www.mediafire.com/view/zd7q3v80igooyq2/compile-specify-cb-sdk-path.png).  
-* Select target 'public' and compile.  
-
-This should give you 3 files : `libOpenFilesList.so` , `OpenFilesListPlus.zip` `OpenFilesListPlus.cbPlugin`.
-
-##### 5.2.3 Install ( all platforms )
-
-You can just install the plugin from _codeblocks_ ( the one that you just have compiled ), clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
-
-#### 6 issues
-Compiling against wxWidgets >= 3.0 is not yet tested.
