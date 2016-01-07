@@ -33,8 +33,11 @@ clone the repo : `git clone https://github.com/earlgrey-bis/cb-OpenFilesListPlus
 switch to pub branch : `git checkout -b pub` 
 
 #### 5.2 Set up C::B global vars
-cb : Since you have a fresh _codeblocks_ svn revision >= 10502, define cb base field accordingly  
-wx : Header files for wxWidgets
+cb : Since you have a fresh _codeblocks_ svn revision >= 10502, define cb base field accordingly ( ex : /home/user/src/codeblocks/svn10502/trunk/src )  
+
+wx : Windows Developpement files for wxWidgets
+* Linux : you can leave blank, wx-config does the work
+* Windows : ex `C:\...\wxWidgets-2.8.12-rc2-TDMgcc-x32`
 
 #### 5.3 Build
 Open the `codeblocks.oflp-plugin.workspace` within C::B
