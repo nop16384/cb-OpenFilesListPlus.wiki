@@ -37,6 +37,7 @@ cb : Since you have a fresh _codeblocks_ svn revision >= 10502, define cb base f
 wx : Header files for wxWidgets
 
 #### 5.3 Build
+Open the `codeblocks.oflp-plugin.workspace` within C::B
 
 ##### 5.3.1 Build : Linux
 Build the devel-linux or Debug-linux target
