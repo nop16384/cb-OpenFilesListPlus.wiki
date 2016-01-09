@@ -2,8 +2,8 @@
 This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin. 
 
 ### 2 Presentation - features
-Screenshots [here](http://www.mediafire.com/view/5c6hlazxfg3hn78/presentation-features-001.png), 
-[here](http://www.mediafire.com/view/32twxxgs23kx29f/presentation-features-002.png)  
+Screenshots : [linux](http://www.mediafire.com/view/5c6hlazxfg3hn78/presentation-features-001.png), 
+[win](http://www.google.com)  
 
 The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, but in addition :
  1. you can group open files in sub-panes
