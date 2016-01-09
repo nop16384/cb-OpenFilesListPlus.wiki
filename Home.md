@@ -4,7 +4,7 @@ This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/in
 ***
 ### 2 Presentation - features
 Screenshots : [linux](http://www.mediafire.com/view/5c6hlazxfg3hn78/presentation-features-001.png), 
-[win](http://www.google.com)  
+[win7](http://www.mediafire.com/view/455tdt4yq83fg3a/presentation-features-ms.png)  
 
 The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, but in addition :
  1. you can group open files in sub-panes
