@@ -1,6 +1,7 @@
 ### 1 Short description
 This is an enhanced version of the [OpenFilesList](http://wiki.codeblocks.org/index.php?title=Open_Files_List_plugin) _codeblocks_ plugin. 
 
+***
 ### 2 Presentation - features
 Screenshots : [linux](http://www.mediafire.com/view/5c6hlazxfg3hn78/presentation-features-001.png), 
 [win](http://www.google.com)  
@@ -9,17 +10,20 @@ The OpenFilesListPlus plugin operates like the classical OpenFilesList plugin, b
  1. you can group open files in sub-panes
  2. it has a "productivity" mode in which you switch the current edited file by **single-clicking** a file in a sub-pane
 
+***
 ### 3 Manual
 Click the little colored bars and see ( traffic lights have the same meaning everywhere ).  
 The workspace defines panels.  
 Each project defines in which panel its open files must appear in. 
 
+***
 ### 4 Development status
 Work in progress, no release candidate yet.  
 The **'master'** branch is for the main developpement.  
 The **'pub'** branch is for end-users ; versions in that branch should be runnable.
 
-### 5 Getting it working
+***
+### 5 Install from sources
 
 * The plugin relies on two events ( cbEVT_WORKSPACE_CLOSE_BEGIN & cbEVT_WORKSPACE_CLOSE_COMPLETE ) not
 included in historical C::B source code. 
@@ -55,3 +59,6 @@ contributions welcome !
 The `OpenFilesListPlus.cbplugin` file is under the `devel` or `Debug` directory, depending the target you have compiled.
 You can install the plugin from _codeblocks_ : clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
 
+***
+### 6 Install from .cbplugin file
+There are a few binaries availables [here](https://github.com/earlgrey-bis/cb-OpenFilesListPlus/wiki/Binaries)
