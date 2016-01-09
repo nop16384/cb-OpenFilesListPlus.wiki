@@ -37,28 +37,29 @@ clone the repo : `git clone https://github.com/earlgrey-bis/cb-OpenFilesListPlus
 switch to pub branch : `git checkout -b pub` 
 
 #### 5.2 Set up C::B global vars
-cb : Since you have a fresh _codeblocks_ svn revision >= 10502, define cb base field accordingly ( ex : /home/user/src/codeblocks/svn10502/trunk/src )  
+cb : ex `/home/user/src/codeblocks/svn10502/trunk/src`
 
 wx : Windows Developpement files for wxWidgets
 * Linux : you can leave blank, wx-config does the work
 * Windows : ex `C:\...\wxWidgets-2.8.12-rc2-TDMgcc-x32`
 
 #### 5.3 Build
-Open the `codeblocks.oflp-plugin.workspace` within C::B
 
 ##### 5.3.1 Build : Linux
-Build the devel-linux or Debug-linux target
+Open the `oflp-pub-linux.workspace` file within C::B
+Build the devel, debug, or release target.
  
 ##### 5.3.2 Build : Windows
-Build the devel-ms or Debug-ms target
+Open the `oflp-pub-win.workspace` file within C::B
+Build the devel, debug, or release target.
 
 ###### 5.3.3 Build : Mac
 contributions welcome !
 
 ##### 5.4 Install ( all platforms )
-The `OpenFilesListPlus.cbplugin` file is under the `devel` or `Debug` directory, depending the target you have compiled.
+The `OpenFilesListPlus.cbplugin` file is under the `flavour/os` directory ( ex : debug/linux ) directory.
 You can install the plugin from _codeblocks_ : clicking menu "plugins -> manage plugins -> install new" and select the `OpenFilesListPlus.cbPlugin` file.
 
 ***
-### 6 Install from .cbplugin file
+### 6 Install from precompiled .cbplugin file
 There are a few binaries availables [here](https://github.com/earlgrey-bis/cb-OpenFilesListPlus/wiki/Binaries)
