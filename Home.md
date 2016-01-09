@@ -18,9 +18,9 @@ Each project defines in which panel its open files must appear in.
 
 ***
 ### 4 Development status
-Work in progress, no release candidate yet.  
+versions  >> 1.0 should be usable ; memory leaks possible.
 The **'master'** branch is for the main developpement.  
-The **'pub'** branch is for end-users ; versions in that branch should be runnable.
+The **'pub-ms'** , **'pub-linux '** branches are for end-users;
 
 ***
 ### 5 Install from sources
@@ -34,7 +34,7 @@ In short terms, **you have to compile a _codeblocks_ svn revision >= 10502  for 
 
 #### 5.1 Install the OpenFilesListPlus sources
 clone the repo : `git clone https://github.com/earlgrey-bis/cb-OpenFilesListPlus.git`  
-switch to pub branch : `git checkout -b pub` 
+switch to pub branch : `git checkout -b pub_linux` ( or `pub-ms`) 
 
 #### 5.2 Set up C::B global vars
 cb : ex `/home/user/src/codeblocks/svn10502/trunk/src`
