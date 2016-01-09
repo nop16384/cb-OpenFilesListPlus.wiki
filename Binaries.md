@@ -1,8 +1,11 @@
-#### Version 1.0
+#### Version 1.1
 
 ##### Microsoft Os
 
-###### [1.0](http://www.github.com) TDM-GCC : x32, gcc-4.9.2  
+###### v-1.1 TDM-GCC : x32, gcc-4.9.2
+
+###### [devel](http://www.mediafire.com/download/boouc9702c5nug2/OpenFilesListPlus_v-1.1_dev_win_TDM-GCC_x32_4.9.2.cbplugin) [debug](http://www.mediafire.com/download/ianiy0vcmajfjxu/OpenFilesListPlus_v-1.1_dbg_win_TDM-GCC_x32_4.9.2.cbplugin) [release](http://www.mediafire.com/download/fsmm91o4qmi25cr/OpenFilesListPlus_v-1.1_rel_win_TDM-GCC_x32_4.9.2.cbplugin)
+
 
 | OS            | CB version    | Status|
 | :------------ |:-------------:| -----:|
