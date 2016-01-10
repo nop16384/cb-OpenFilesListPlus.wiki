@@ -2,7 +2,7 @@
 
 ##### Microsoft Os
 
-###### TDM-x32-GCC-4.9.2 : [devel](http://www.mediafire.com/download/boouc9702c5nug2/OpenFilesListPlus_v-1.1_dev_win_TDM-GCC_x32_4.9.2.cbplugin) [debug](http://www.mediafire.com/download/ianiy0vcmajfjxu/OpenFilesListPlus_v-1.1_dbg_win_TDM-GCC_x32_4.9.2.cbplugin) [release](http://www.mediafire.com/download/fsmm91o4qmi25cr/OpenFilesListPlus_v-1.1_rel_win_TDM-GCC_x32_4.9.2.cbplugin)
+###### TDM-x32-GCC-4.9.2 : [devel](https://www.mediafire.com/folder/xsa9ufx5i22u6/1.1_dev_win_TDM-x32-GCC-4.9.2_wx-2.8.12) [debug](https://www.mediafire.com/folder/5ua84loo4uo41/1.1_dbg_win_TDM-x32-GCC-4.9.2_wx-2.8.12) [release](https://www.mediafire.com/folder/38eihvlwg72ka/1.1_rel_win_TDM-x32-GCC-4.9.2_wx.2.8.12)
 
 
 | OS            | CB version    | Status|
