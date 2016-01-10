@@ -34,7 +34,7 @@ In short terms, **you have to compile a _codeblocks_ svn revision >= 10502  for 
 
 #### 5.1 Install the OpenFilesListPlus sources
 clone the repo : `git clone https://github.com/earlgrey-bis/cb-OpenFilesListPlus.git`  
-switch to pub branch : `git checkout -b pub_linux` ( or `pub-ms`) 
+switch to pub branch : `git checkout -b pub-linux` ( or `pub-ms`) 
 
 #### 5.2 Set up C::B global vars
 cb : ex `/home/user/src/codeblocks/svn10502/trunk/src`
